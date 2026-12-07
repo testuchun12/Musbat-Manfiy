@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="musbat-manfiy"/>
+        <attribute name="authors" value="User"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-07 03:37:46 "/>
+        <attribute name="created" value="VXNlcjtERVNLVE9QLUZFUUQyQU87MjAyNi0xMi0wNzsiMDM6MTQ6NDEgIjsyNjY4"/>
+        <attribute name="edited" value="VXNlcjtERVNLVE9QLUZFUUQyQU87MjAyNi0xMi0wNzsiMDM6Mzc6NDYgIjsxOzI3ODY="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="son" type="Integer" array="False" size=""/>
+            <input variable="son"/>
+            <if expression="son &gt; 0">
+                <then>
+                    <output expression="&quot;Musbat son&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="son == 0">
+                        <then>
+                            <output expression="&quot;0 soni Musbat ham emas Manfiy ham emas&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;Manfiy son&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
